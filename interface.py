@@ -1,7 +1,13 @@
+import os
 import httpx
+from dotenv import load_dotenv
+
+load_dotenv()
 
 API_URL = 'https://api.groq.com/openai/v1/chat/completions'
-API_KEY = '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'
+API_KEY = os.getenv('API_KEY')
+
+print(API_KEY)
 
 def interact_with_ai(*, prompt) -> dict:
   try:
