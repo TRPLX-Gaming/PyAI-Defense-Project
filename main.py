@@ -38,7 +38,7 @@ def start(*, mode: int = 0):
         flag = False
         break
       
-      print(f'{username}: {user_prompt}')
+      print(f'{username}: {user_prompt}\n')
       ai_response = interact_with_ai(prompt=user_prompt)
       
       if isinstance(ai_response,dict):

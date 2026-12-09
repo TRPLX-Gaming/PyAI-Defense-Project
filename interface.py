@@ -28,7 +28,9 @@ def interact_with_ai(*, prompt) -> dict:
           'role': 'user',
           'content': f'{prompt}'
         }  
-      ]
+      ],
+      'max_completion_tokens': 500,
+      'reasoning_effort': None
     }
     
     with httpx.Client() as client:
